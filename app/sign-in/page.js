@@ -9,7 +9,7 @@ export default function SignInPage() {
           <div className="flex h-6 w-6 items-center justify-center rounded-md bg-primary text-primary-foreground">
             <Bot className="size-4" />
           </div>
-          AI Platform
+          Open Source AI Platform
         </a>
         <SignInForm />
       </div>
